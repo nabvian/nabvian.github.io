@@ -15,6 +15,7 @@
   @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --brand: #8cc0ea; --brand-soft: #13283a; --on-brand: #08192a; } }
   :root[data-theme="dark"] { --brand: #8cc0ea; --brand-soft: #13283a; --on-brand: #08192a; }
   .brand i { background: url(logo.svg) center / cover no-repeat; }
+  @media (max-width: 960px) { .topbar nav { gap: 12px; font-size: 13px; } }
   .hero-logo { width: 72px; height: 72px; border-radius: 16px; margin-bottom: 14px; display: block; }
   .prototype { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: 22px; }
   .prototype div { border: 1px solid color-mix(in srgb, var(--warn) 45%, var(--line)); background: var(--warn-soft); border-radius: 10px; padding: 12px 14px; }
