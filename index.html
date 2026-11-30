@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Koushik Das — live project demos</title>
+<meta name="description" content="Research projects in clinical evidence, rare-disease decision support and verifiable benchmarks. Every demo runs in your browser with no sign-up and no install.">
+<meta property="og:title" content="Koushik Das — live project demos">
+<meta property="og:description" content="ClinicalCore, CARETRACE, ORPHARA, DMOS, Q-BenchMed, UMNA and Graphspace. Every demo runs in your browser: no sign-up, no install.">
+<meta property="og:image" content="https://nabvian.github.io/img/orphara-engine-light.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f2a44'/%3E%3Ctext x='16' y='21.5' font-family='Arial' font-size='14' font-weight='700' text-anchor='middle' fill='white'%3EKD%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#projects">Skip to the projects</a>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#top"><i aria-hidden="true">KD</i>Koushik Das</a>
+    <nav aria-label="Sections">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="whitepaper/">Whitepaper</a>
+      <a href="https://github.com/nabvian">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow">Live project demos</p>
+    <h1>Software that shows its evidence, and says plainly what it cannot claim</h1>
+    <p class="lede">Research projects in clinical evidence, rare-disease decision support, medical imaging, pharmaceutical formulation and verifiable benchmarks. Live demos open in your browser with nothing to sign up for or install, pre-loaded with synthetic or recorded data; showcases of private work present the architecture and recorded results.</p>
+    <div class="stats">
+      <div class="stat"><strong>15</strong><span>projects: 7 live demos and 8 showcases of private work</span></div>
+      <div class="stat"><strong>4</strong><span>run the project's real code in your browser, via WebAssembly</span></div>
+      <div class="stat"><strong>0</strong><span>sign-ups, installs or uploads</span></div>
+      <div class="stat"><strong>100%</strong><span>synthetic or recorded data; no patient data anywhere</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="projects-head">
+      <h2>Projects</h2>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button type="button" aria-pressed="true" data-filter="all">All</button>
+        <button type="button" aria-pressed="false" data-filter="clinical">Health &amp; pharma</button>
+        <button type="button" aria-pressed="false" data-filter="benchmarks">Verifiable benchmarks</button>
+        <button type="button" aria-pressed="false" data-filter="tools">Developer tools</button>
+      </div>
+    </div>
+
+    <div class="grid">
+      <article class="project" data-cat="clinical">
+        <a class="thumb" href="https://nabvian.github.io/caretrace-demo/" tabindex="-1" aria-hidden="true"><picture><source srcset="img/caretrace-demo-dark.jpg" media="(prefers-color-scheme: dark)"><img src="img/caretrace-demo-light.jpg" alt="" width="640" height="400" loading="lazy"></picture></a>
+        <div class="body">
+          <p class="kicker">Clinical evidence · medical-record audit</p>
+          <h3>CARETRACE</h3>
+          <p class="pitch">Evidence audit for fragmented medical records: connect the evidence, expose the gaps, preserve the source.</p>
+          <ul class="try">
+            <li>Four fictional patients, pre-loaded and audited by the real pipeline</li>
+            <li>Conflicts, evidence gaps, timeline and evidence graph, each linked to its source page</li>
+            <li>FHIR R4 and HL7 v2.5.1 export, generated in the browser</li>
+          </ul>
+          <p class="runs"><span class="pill">Pre-computed audits · static demo</span><span class="pill">Core: AGPL-3.0</span></p>
+          <div class="actions"><a class="button" href="https://nabvian.github.io/caretrace-demo/">Open live demo</a><a class="button ghost" href="https://github.com/nabvian/caretrace-core">Source</a></div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="clinical">
+        <a class="thumb" href="https://nabvian.github.io/orphara-engine/" tabindex="-1" aria-hidden="true"><picture><source srcset="img/orphara-engine-dark.jpg" media="(prefers-color-scheme: dark)"><img src="img/orphara-engine-light.jpg" alt="" width="640" height="400" loading="lazy"></picture></a>
+        <div class="body">
+          <p class="kicker">Clinical evidence · rare-disease decision support</p>
+          <h3>ORPHARA</h3>
+          <p class="pitch">A disease-blind reasoning engine: a ranked shortlist with its reasons, and a plain statement of which confirmatory tests are still missing.</p>
+          <ul class="try">
+            <li>Seven synthetic cases, plus your own text or PDF</li>
+            <li>Watch a candidate rise from Possible to StronglySupported when a lab report is added</li>
+            <li>Edit the knowledge model and recompile it, without changing engine code</li>
+          </ul>
+          <p class="runs"><span class="pill live">Real engine in your browser · Rust → WebAssembly</span><span class="pill">AGPL-3.0</span></p>
+          <div class="actions"><a class="button" href="https://nabvian.github.io/orphara-engine/">Open live demo</a><a class="button ghost" href="https://github.com/nabvian/orphara-engine">Source</a></div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="clinical">
+        <a class="thumb" href="https://nabvian.github.io/dmos-demo/" tabindex="-1" aria-hidden="true"><picture><source srcset="img/dmos-demo-dark.jpg" media="(prefers-color-scheme: dark)"><img src="img/dmos-demo-light.jpg" alt="" width="640" height="400" loading="lazy"></picture></a>
+        <div class="body">
+          <p class="kicker">Clinical evidence · blood-smear morphology</p>
+          <h3>DMOS</h3>
+          <p class="pitch">One thin-film blood-smear field in; a sealed structural finding out, or a typed refusal that names the repair.</p>
+          <ul class="try">
+            <li>Refusal explorer: change what an operator declares and see which stage stops the run</li>
+            <li>A recorded structural finding and four reportability states</li>
+            <li>Alter one value after sealing and see the record name where</li>
+          </ul>
+          <p class="runs"><span class="pill">Recorded outputs · source private until validated</span></p>
+          <div class="actions"><a class="button" href="https://nabvian.github.io/dmos-demo/">Open live demo</a><a class="button ghost" href="https://github.com/nabvian/dmos-demo">Showcase repo</a></div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="clinical">
+        <a class="thumb" href="https://nabvian.github.io/clinicalcore/" tabindex="-1" aria-hidden="true"><img src="img/clinicalcore-light.jpg" alt="" width="640" height="400" loading="lazy"></a>
+        <div class="body">
+          <p class="kicker">Clinical tools · free for everyday use</p>
+          <h3>ClinicalCore</h3>
+          <p class="pitch">Free clinical calculators that show their working, with every rule cited from an official guideline.</p>
+          <ul class="try">
+            <li>ObiLogic: obstetric history and the antenatal card reader, in English, Hindi and Bengali</li>
+            <li>Death certificate wording, antenatal visits, India's vaccine schedule from birth to 16 years, and the expanded Apgar record</li>
+            <li>Sign the note, copy it into any record, and use it offline</li>
+            <li><a href="https://nabvian.github.io/clinicalcore/#video">Watch the 2-minute explainer video</a></li>
+          </ul>
+          <p class="runs"><span class="pill live">Real engine in your browser · Rust → WebAssembly</span><span class="pill">Not clinically validated</span></p>
+          <div class="actions"><a class="button" href="https://nabvian.github.io/clinicalcore/">Open the tools</a><a class="button ghost" href="https://github.com/nabvian/clinicalcore/issues/new?template=feedback.md">Send feedback</a></div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="clinical">
+        <a class="thumb" href="projects/reform-x/" tabindex="-1" aria-hidden="true"><img src="img/reform-x-light.jpg" alt="" width="640" height="400" loading="lazy"></a>
+        <div class="body">
+          <p class="kicker">Pharma R&amp;D · formulation research</p>
+          <h3>RE-FORM X</h3>
+          <p class="pitch">An evidence-led formulation research workspace: evidence, formulation design, scientific modelling and laboratory execution in one traceable workflow.</p>
+          <ul class="try">
+            <li>A public-data replay from a published reference product to an untested candidate</li>
+            <li>A weak model rejected by declared gates; an out-of-domain request abstains</li>
+            <li>A nine-run confirmation plan instead of treating a prediction as proof</li>
+          </ul>
+          <p class="runs"><span class="pill">Showcase · proprietary, code private</span><span class="pill">Rust · 372 tests passing</span></p>
+          <div class="actions"><a class="button" href="projects/reform-x/">Open showcase</a><a class="button ghost" href="projects/reform-x/#replay">The replay</a></div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="clinical">
+        <a class="thumb" href="projects/lumera/" tabindex="-1" aria-hidden="true"><picture><source srcset="img/lumera-dark.jpg" media="(prefers-color-scheme: dark)"><img src="img/lumera-light.jpg" alt="" width="640" height="400" loading="lazy"></picture></a>
+        <div class="body">
+          <p class="kicker">Medical imaging research · evidence extraction</p>
+          <h3>LUMERA</h3>
+          <p class="pitch">Structured evidence extraction for chest radiographs: what can be observed, how reliable it is, and what cannot be assessed, for a separate reasoning layer.</p>
+          <ul class="try">
+            <li>14 screens of a working proof of concept, from evidence to a traceable report</li>
+            <li>Five evidence states, from Absent to Mask failed, that are never interchangeable</li>
+            <li>The Evidence-Guided (EG) research hypothesis, stated as unproven</li>
+          </ul>
+          <p class="runs"><span class="pill">Showcase · research prototype, code private</span></p>
+          <div class="actions"><a class="button" href="projects/lumera/">Open showcase</a><a class="button ghost" href="projects/lumera/#poc">See it working</a></div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="clinical">
+        <a class="thumb" href="projects/pathex/" tabindex="-1" aria-hidden="true"><img src="img/pathex-light.jpg" alt="" width="640" height="400" loading="lazy"></a>
+        <div class="body">
+          <p class="kicker">Clinical decision support · haematology</p>
+          <h3>PATHEX</h3>
+          <p class="pitch">Explainable, offline decision support for the adult blood count: a ranked suspicion, its confidence, and the confirmatory test that settles it.</p>
+          <ul class="try">
+            <li>93 structured inputs, 115 outcomes and 51 confirmatory tests, every one listed</li>
+            <li>A web simulation of the real interface, replaying 14 synthetic cases</li>
+            <li>Built for low- and middle-income settings; free to government PHCs and charitable hospitals after validation</li>
+          </ul>
+          <p class="runs"><span class="pill">Showcase · code private</span><span class="pill">Research prototype · not validated</span></p>
+          <div class="actions"><a class="button" href="projects/pathex/">Open showcase</a><a class="button ghost" href="projects/pathex/demo/">Try the simulation</a></div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="clinical">
+        <a class="thumb" href="projects/ultrasound-guidance/" tabindex="-1" aria-hidden="true"><picture><source srcset="img/ultrasound-guidance-dark.jpg" media="(prefers-color-scheme: dark)"><img src="img/ultrasound-guidance-light.jpg" alt="" width="640" height="400" loading="lazy"></picture></a>
+        <div class="body">
+          <p class="kicker">Medical imaging · ultrasound acquisition</p>
+          <h3>Ultrasound Guidance</h3>
+          <p class="pitch">A layer beside the ultrasound machines hospitals already own: prove every frame is live, then guide the person holding the probe.</p>
+          <ul class="try">
+            <li>332 of 332 injected video stalls caught within 250 ms, on replay</li>
+            <li>What is proven, what still needs real hardware, and what it will never do</li>
+            <li>The roadmap to safe guidance, and the specialist gap it targets in rural India</li>
+          </ul>
+          <p class="runs"><span class="pill">Showcase · code private</span><span class="pill">Rust · 41 tests passing</span></p>
+          <div class="actions"><a class="button" href="projects/ultrasound-guidance/">Open showcase</a><a class="button ghost" href="projects/ultrasound-guidance/#status">What is proven</a></div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="clinical">
+        <a class="thumb" href="projects/proteora/" tabindex="-1" aria-hidden="true"><img src="img/proteora.svg" alt="" width="640" height="400" loading="lazy"></a>
+        <div class="body">
+          <p class="kicker">Molecular evidence · protein variants</p>
+          <h3>PROTEORA</h3>
+          <p class="pitch">A verdict about one protein variant with the evidence that produced it, and a stated refusal wherever the evidence cannot decide.</p>
+          <ul class="try">
+            <li>72 traceable claims across two worked proteins, and the one it withdrew on inspection</li>
+            <li>441 of 441 refusals independently confirmed warranted, with a positive control</li>
+            <li>Four hypotheses stated as things that could fail, with how each would fail</li>
+          </ul>
+          <p class="runs"><span class="pill">Showcase · code private</span><span class="pill">Rust · research prototype</span></p>
+          <div class="actions"><a class="button" href="projects/proteora/">Open showcase</a><a class="button ghost" href="projects/proteora/#case">The worked example</a></div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="clinical">
+        <a class="thumb" href="projects/enstpi/" tabindex="-1" aria-hidden="true"><img src="img/enstpi-light.jpg" alt="" width="640" height="400" loading="lazy"></a>
+        <div class="body">
+          <p class="kicker">Neurology · EEG research</p>
+          <h3>ENSTPI</h3>
+          <p class="pitch">A research hypothesis: years of EEG reports can become one honest, computable history that says what was seen, what was never reported, and what cannot yet be concluded.</p>
+          <ul class="try">
+            <li>Real output from an end-to-end prototype, on synthetic reports only</li>
+            <li>Four hypotheses stated as things that could fail; none tested yet</li>
+            <li>6 of 15 milestones complete, with the pending ones listed plainly</li>
+          </ul>
+          <p class="runs"><span class="pill">Showcase · research hypothesis, code private</span><span class="pill">Synthetic data only</span></p>
+          <div class="actions"><a class="button" href="projects/enstpi/">Open showcase</a><a class="button ghost" href="projects/enstpi/#progress">Progress</a></div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="clinical">
+        <a class="thumb" href="projects/cree/" tabindex="-1" aria-hidden="true"><img src="img/cree.svg" alt="" width="640" height="400" loading="lazy"></a>
+        <div class="body">
+          <p class="kicker">Molecular evidence · RNA structure</p>
+          <h3>CREE</h3>
+          <p class="pitch">An RNA structure with a verdict on every helix: physics, a learned model and probing data, counted only as far as they are independent.</p>
+          <ul class="try">
+            <li>Preregistered and tested blind on 5,388 RNAs from unseen families</li>
+            <li>Around the BPfold folder, 91.2% of the helices it supports are correct</li>
+            <li>Four failed tests reported as failures, including its own accuracy gap</li>
+          </ul>
+          <p class="runs"><span class="pill">Showcase · code private</span><span class="pill">Rust + Python · version 0.1.0</span></p>
+          <div class="actions"><a class="button" href="projects/cree/">Open showcase</a><a class="button ghost" href="projects/cree/#status">What is good, what is not</a></div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="benchmarks">
+        <a class="thumb" href="https://nabvian.github.io/qbenchmed/" tabindex="-1" aria-hidden="true"><picture><source srcset="img/qbenchmed-dark.jpg" media="(prefers-color-scheme: dark)"><img src="img/qbenchmed-light.jpg" alt="" width="640" height="400" loading="lazy"></picture></a>
+        <div class="body">
+          <p class="kicker">Verifiable benchmarks · quantum vs classical</p>
+          <h3>Q-BenchMed</h3>
+          <p class="pitch">Does quantum optimisation help on a real biomedical decision problem? Classical solvers and QAOA get the identical QUBO.</p>
+          <ul class="try">
+            <li>Run every solver on one QUBO, live</li>
+            <li>Re-solve the real 66-biomarker instance and see where greedy stalls</li>
+            <li>Compare the penalty-free constrained mixer with penalty QAOA</li>
+          </ul>
+          <p class="runs"><span class="pill live">Real package in your browser · Python via Pyodide</span><span class="pill">AGPL-3.0</span></p>
+          <div class="actions"><a class="button" href="https://nabvian.github.io/qbenchmed/">Open live demo</a><a class="button ghost" href="https://github.com/nabvian/qbenchmed">Source</a></div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="benchmarks">
+        <a class="thumb" href="https://nabvian.github.io/umna-benchmarks/" tabindex="-1" aria-hidden="true"><picture><source srcset="img/umna-benchmarks-dark.jpg" media="(prefers-color-scheme: dark)"><img src="img/umna-benchmarks-light.jpg" alt="" width="640" height="400" loading="lazy"></picture></a>
+        <div class="body">
+          <p class="kicker">Verifiable benchmarks · continual learning</p>
+          <h3>UMNA</h3>
+          <p class="pitch">Adding capabilities without silent regression: a frozen Core, capability routing and conservative promotion.</p>
+          <ul class="try">
+            <li>The scoreboard, including what failed</li>
+            <li>Try the promotion gate's rules yourself</li>
+            <li>Check every preregistration and result-file hash in your browser</li>
+          </ul>
+          <p class="runs"><span class="pill">Preprint on Zenodo · results CC BY 4.0</span></p>
+          <div class="actions"><a class="button" href="https://nabvian.github.io/umna-benchmarks/">Open live demo</a><a class="button ghost" href="https://github.com/nabvian/umna-benchmarks">Results repo</a></div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="tools">
+        <a class="thumb" href="projects/biocompute/" tabindex="-1" aria-hidden="true"><img src="img/biocompute.jpg" alt="" width="640" height="400" loading="lazy"></a>
+        <div class="body">
+          <p class="kicker">Developer tools · molecular computing</p>
+          <h3>BioCompute</h3>
+          <p class="pitch">Test a molecular computer in software first: an ordinary program becomes a molecular design, is simulated with real randomness, and its answer is checked independently.</p>
+          <ul class="try">
+            <li>Watch molecules search a network, from the recorded run</li>
+            <li>Faults injected on purpose, and caught before a wrong answer is released</li>
+            <li>87 prior works listed, every reference looked up and checked</li>
+          </ul>
+          <p class="runs"><span class="pill">Showcase · code private</span><span class="pill">Simulation only · version 0.1.0</span></p>
+          <div class="actions"><a class="button" href="projects/biocompute/">Open showcase</a><a class="button ghost" href="projects/biocompute/#video">The video</a></div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="tools">
+        <a class="thumb" href="https://nabvian.github.io/graphspace/" tabindex="-1" aria-hidden="true"><picture><source srcset="img/graphspace-dark.jpg" media="(prefers-color-scheme: dark)"><img src="img/graphspace-light.jpg" alt="" width="640" height="400" loading="lazy"></picture></a>
+        <div class="body">
+          <p class="kicker">Developer tools · computational graphs</p>
+          <h3>Graphspace</h3>
+          <p class="pitch">Typed computational graphs with resource contracts, memory planning, structured failures and execution evidence.</p>
+          <ul class="try">
+            <li>A playground running the real package: build, validate and execute graphs</li>
+            <li>See shape, memory and overflow mistakes caught before a wrong number appears</li>
+            <li>Benchmarks against NumPy with thresholds fixed before each run</li>
+          </ul>
+          <p class="runs"><span class="pill live">Real package in your browser · Python via Pyodide</span><span class="pill">Apache-2.0</span></p>
+          <div class="actions"><a class="button" href="https://nabvian.github.io/graphspace/">Open live demo</a><a class="button ghost" href="https://github.com/nabvian/graphspace">Source</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="band">
+  <div class="wrap about">
+    <div class="about-text">
+      <p class="eyebrow">About</p>
+      <h2>One research programme, built one validated step at a time</h2>
+      <p>I'm Koushik Das, an independent researcher. Across the work presented here, I serve as the architect and algorithm designer: I define what each system should do, how it should behave when the evidence is limited, and how its performance should be evaluated. Implementation is carried out by my team together with AI coding agents, working from these designs, and every change is reviewed and tested before release.</p>
+      <p>Although the projects above may appear separate, each is a component of a larger, long-term research programme. Each one examines a single idea carefully before it becomes part of that wider effort: whether a system can decline to answer rather than guess, whether evidence can remain traceable from its source to the final decision, and whether a benchmark can be fixed in advance and still be met. Testing these ideas early, openly and on a small scale gives the larger programme a stronger foundation.</p>
+      <p>Further work in my archive will be shared over time, including research on protein mutation, biological computation, and a haematology report analysis system for clinical decision support, which is currently in its clinical validation and refinement phase.</p>
+      <p>The next stage of this work will benefit greatly from a wider team. Two colleagues currently contribute to testing and architecture review, and I would warmly welcome more: researchers from universities and medical colleges, clinicians, reviewers and constructive critics. The collective's charter describes how we work together, how ownership and intellectual property are protected, and how every contribution is publicly recognised.</p>
+      <p>If you lead a startup or research group and feel I could contribute, I would be glad to hear from you by email. I work best with clear goals and the autonomy to pursue them, and I am always happy to discuss my work through the projects and evidence presented here.</p>
+    </div>
+    <div class="about-side">
+      <blockquote class="motto">Research first.<br>Evidence always.<br>Build together.</blockquote>
+      <div class="links">
+        <a class="link-card" href="whitepaper/"><b>Whitepaper</b><span>The Evidence-First Research Collective: a charter for shared work, clear ownership and public recognition</span></a>
+        <a class="link-card" href="https://doi.org/10.5281/zenodo.23097652"><b>Preprint</b><span>Adding Capabilities Without Silent Regression: A Frozen Core, Capability Routing, and Conservative Promotion (Zenodo, 2026)</span></a>
+        <a class="link-card" href="https://github.com/nabvian"><b>GitHub</b><span>github.com/nabvian</span></a>
+        <a class="link-card" href="mailto:engikd1993@gmail.com"><b>Email</b><span>engikd1993@gmail.com</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>Koushik Das · <a href="https://github.com/nabvian">github.com/nabvian</a></p>
+    <p>All patients, documents and models in these demos are synthetic or fictional. The clinical projects are unvalidated research prototypes; none provides diagnosis or treatment advice.</p>
+  </div>
+</footer>
+<script>
+  const buttons = document.querySelectorAll(".filters button");
+  buttons.forEach((b) => b.addEventListener("click", () => {
+    buttons.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    document.querySelectorAll(".project").forEach((p) => { p.hidden = b.dataset.filter !== "all" && p.dataset.cat !== b.dataset.filter; });
+  }));
+</script>
+</body>
+</html>
