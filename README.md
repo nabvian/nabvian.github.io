@@ -20,12 +20,15 @@ recorded data.
 | Ultrasound Guidance — trusted capture, then probe guidance | [projects/ultrasound-guidance](https://nabvian.github.io/projects/ultrasound-guidance/) (showcase) | private |
 | CREE — RNA structure with a verdict on every helix | [projects/cree](https://nabvian.github.io/projects/cree/) (showcase) | private |
 | Graphspace — typed computational graphs | [graphspace](https://nabvian.github.io/graphspace/) | [graphspace](https://github.com/nabvian/graphspace) |
+| Spectrix — X-ray spectrum toolkit (Rust library, MIT) | [opensource/rust/libraries/spectrix](https://nabvian.github.io/opensource/rust/libraries/spectrix/) | [opensource](https://github.com/nabvian/opensource/tree/main/rust/libraries/spectrix) |
 
 The thumbnails in `img/` are screenshots of each demo, in light and dark.
 
 All patients, documents and models in these demos are synthetic or fictional.
 The clinical projects are unvalidated research prototypes and provide no
 diagnosis or treatment advice.
+
+`opensource/` lists the open-source libraries and tools, by language and kind.
 
 `projects/` holds showcase pages for private work: architecture, screenshots and
 recorded results only, never code. `projects/showcase.css` is their shared style.
