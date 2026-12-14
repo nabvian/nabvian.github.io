@@ -20,7 +20,7 @@ recorded data.
 | Ultrasound Guidance — trusted capture, then probe guidance | [projects/ultrasound-guidance](https://nabvian.github.io/projects/ultrasound-guidance/) (showcase) | private |
 | CREE — RNA structure with a verdict on every helix | [projects/cree](https://nabvian.github.io/projects/cree/) (showcase) | private |
 | Graphspace — typed computational graphs | [graphspace](https://nabvian.github.io/graphspace/) | [graphspace](https://github.com/nabvian/graphspace) |
-| Spectrix — X-ray spectrum toolkit (Rust library, MIT) | [opensource/rust/libraries/spectrix](https://nabvian.github.io/opensource/rust/libraries/spectrix/) | [opensource](https://github.com/nabvian/opensource/tree/main/rust/libraries/spectrix) |
+| Spectrix — X-ray spectrum toolkit (Rust library, MIT) | [opensource/libraries/rust/spectrix](https://nabvian.github.io/opensource/libraries/rust/spectrix/) | [opensource](https://github.com/nabvian/opensource/tree/main/libraries/rust/spectrix) |
 
 The thumbnails in `img/` are screenshots of each demo, in light and dark.
 

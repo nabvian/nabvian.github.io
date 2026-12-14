@@ -4,22 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Koushik Das — open source</title>
-<meta name="description" content="Open-source libraries and tools by Koushik Das, organised by language and kind. MIT licence unless stated.">
+<meta name="description" content="Open-source libraries, open-core engines, research projects and open data by Koushik Das, organised by kind and language.">
 <meta property="og:title" content="Koushik Das — open source">
-<meta property="og:description" content="Open-source libraries and tools, organised by language and kind.">
+<meta property="og:description" content="Libraries, open-core engines, research projects and open data: Spectrix, Graphspace, ORPHARA, CARETRACE, Q-BenchMed and UMNA.">
 <meta property="og:image" content="https://nabvian.github.io/img/spectrix.svg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f2a44'/%3E%3Ctext x='16' y='21.5' font-family='Arial' font-size='14' font-weight='700' text-anchor='middle' fill='white'%3EKD%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-<a class="skip" href="#rust">Skip to the projects</a>
+<a class="skip" href="#libraries">Skip to the projects</a>
 <header class="topbar">
   <div class="wrap topbar-inner">
     <a class="brand" href="../"><i aria-hidden="true">KD</i>Koushik Das</a>
     <nav aria-label="Sections">
-      <a href="../#projects">Projects</a>
-      <a href="./">Open source</a>
-      <a href="../whitepaper/">Whitepaper</a>
+      <a href="#libraries">Libraries</a>
+      <a href="#open-core">Open core</a>
+      <a href="#projects">Projects</a>
+      <a href="#open-data">Open data</a>
+      <a href="../">All work</a>
       <a href="https://github.com/nabvian/opensource">GitHub</a>
     </nav>
   </div>
@@ -29,21 +31,33 @@
 <section class="hero" id="top">
   <div class="wrap">
     <p class="eyebrow">Open source</p>
-    <h1>Libraries and tools you can use, read and build on</h1>
-    <p class="lede">Open-source code, organised by language and then by kind: a <b>library</b> is code that other programs call, a <b>tool</b> is a program you run. Every project states its licence, its data sources and how it was checked. Source: <a href="https://github.com/nabvian/opensource">github.com/nabvian/opensource</a>.</p>
+    <h1>Libraries, engines and research you can use, read and build on</h1>
+    <p class="lede">Everything here is released under an open licence, organised by kind:</p>
+    <ul class="try">
+      <li><b>libraries</b> are code that other programs call;</li>
+      <li><b>tools</b> are programs you run;</li>
+      <li><b>open core</b> is the open part of a larger, private system;</li>
+      <li><b>projects</b> are complete research work: code, data and results together;</li>
+      <li><b>open data</b> is results released openly, without the code.</li>
+    </ul>
+    <p class="lede">All of it is collected in one repository: <a href="https://github.com/nabvian/opensource">github.com/nabvian/opensource</a>.</p>
+    <div class="stats">
+      <div class="stat"><strong>2</strong><span>libraries: Rust and Python</span></div>
+      <div class="stat"><strong>2</strong><span>open-core engines</span></div>
+      <div class="stat"><strong>1</strong><span>research project: a benchmark</span></div>
+      <div class="stat"><strong>1</strong><span>open-data release</span></div>
+    </div>
   </div>
 </section>
 
-<section id="rust">
+<section id="libraries">
   <div class="wrap">
-    <div class="projects-head">
-      <h2>Rust · Libraries</h2>
-    </div>
+    <div class="projects-head"><h2>Libraries</h2></div>
     <div class="grid">
       <article class="project">
-        <a class="thumb" href="rust/libraries/spectrix/" tabindex="-1" aria-hidden="true"><img src="../img/spectrix.svg" alt="" width="640" height="400" loading="lazy"></a>
+        <a class="thumb" href="libraries/rust/spectrix/" tabindex="-1" aria-hidden="true"><img src="../img/spectrix.svg" alt="" width="640" height="400" loading="lazy"></a>
         <div class="body">
-          <p class="kicker">Rust library · X-ray physics</p>
+          <p class="kicker">Library · Rust · X-ray physics</p>
           <h3>Spectrix</h3>
           <p class="pitch">X-ray tube spectra, filtration, half-value layers, kerma and beam quality, on current open physics data.</p>
           <ul class="try">
@@ -52,7 +66,108 @@
             <li>BremsLib 2025 and EPICS2025 data, redistributable with attribution</li>
           </ul>
           <p class="runs"><span class="pill">Version 0.1.0</span><span class="pill">MIT</span></p>
-          <div class="actions"><a class="button" href="rust/libraries/spectrix/">Project page</a><a class="button ghost" href="https://github.com/nabvian/opensource/tree/main/rust/libraries/spectrix">Source</a></div>
+          <div class="actions"><a class="button" href="libraries/rust/spectrix/">Project page</a><a class="button ghost" href="https://github.com/nabvian/opensource/tree/main/libraries/rust/spectrix">Source</a></div>
+        </div>
+      </article>
+
+      <article class="project">
+        <a class="thumb" href="https://nabvian.github.io/graphspace/" tabindex="-1" aria-hidden="true"><picture><source srcset="../img/graphspace-dark.jpg" media="(prefers-color-scheme: dark)"><img src="../img/graphspace-light.jpg" alt="" width="640" height="400" loading="lazy"></picture></a>
+        <div class="body">
+          <p class="kicker">Library · Python · computational graphs</p>
+          <h3>Graphspace</h3>
+          <p class="pitch">Typed computational graphs with resource contracts, memory planning, structured failures and execution evidence.</p>
+          <ul class="try">
+            <li>A playground running the real package: build, validate and execute graphs</li>
+            <li>See shape, memory and overflow mistakes caught before a wrong number appears</li>
+            <li>Benchmarks against NumPy with thresholds fixed before each run</li>
+          </ul>
+          <p class="runs"><span class="pill live">Real package in your browser · Python via Pyodide</span><span class="pill">Apache-2.0</span></p>
+          <div class="actions"><a class="button" href="https://nabvian.github.io/graphspace/">Open playground</a><a class="button ghost" href="https://github.com/nabvian/graphspace">Source</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="open-core" class="band">
+  <div class="wrap">
+    <div class="projects-head"><h2>Open core</h2></div>
+    <div class="grid">
+      <article class="project">
+        <a class="thumb" href="https://nabvian.github.io/orphara-engine/" tabindex="-1" aria-hidden="true"><picture><source srcset="../img/orphara-engine-dark.jpg" media="(prefers-color-scheme: dark)"><img src="../img/orphara-engine-light.jpg" alt="" width="640" height="400" loading="lazy"></picture></a>
+        <div class="body">
+          <p class="kicker">Open core · Rust · rare-disease decision support</p>
+          <h3>ORPHARA engine</h3>
+          <p class="pitch">A disease-blind reasoning engine: a ranked shortlist with its reasons, and a plain statement of which confirmatory tests are still missing. The engine is open; the medical knowledge lives outside it.</p>
+          <ul class="try">
+            <li>Seven synthetic cases, plus your own text or PDF</li>
+            <li>Watch a candidate rise from Possible to StronglySupported when a lab report is added</li>
+            <li>Edit the knowledge model and recompile it, without changing engine code</li>
+          </ul>
+          <p class="runs"><span class="pill live">Real engine in your browser · Rust → WebAssembly</span><span class="pill">AGPL-3.0</span></p>
+          <div class="actions"><a class="button" href="https://nabvian.github.io/orphara-engine/">Open live demo</a><a class="button ghost" href="https://github.com/nabvian/orphara-engine">Source</a></div>
+        </div>
+      </article>
+
+      <article class="project">
+        <a class="thumb" href="https://nabvian.github.io/caretrace-demo/" tabindex="-1" aria-hidden="true"><picture><source srcset="../img/caretrace-demo-dark.jpg" media="(prefers-color-scheme: dark)"><img src="../img/caretrace-demo-light.jpg" alt="" width="640" height="400" loading="lazy"></picture></a>
+        <div class="body">
+          <p class="kicker">Open core · TypeScript · medical-record audit</p>
+          <h3>CARETRACE core</h3>
+          <p class="pitch">Evidence audit for fragmented medical records: connect the evidence, expose the gaps, preserve the source. The deterministic reasoning core is open; the full system is private.</p>
+          <ul class="try">
+            <li>Facts separated from claims, each pointing back to its page and text</li>
+            <li>Disagreements between reports recorded, never silently resolved</li>
+            <li>Same input, same output: no model in the reconciliation loop</li>
+          </ul>
+          <p class="runs"><span class="pill">TypeScript package</span><span class="pill">AGPL-3.0</span></p>
+          <div class="actions"><a class="button" href="https://nabvian.github.io/caretrace-demo/">Open live demo</a><a class="button ghost" href="https://github.com/nabvian/caretrace-core">Source</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="projects-head"><h2>Projects · Benchmarks</h2></div>
+    <div class="grid">
+      <article class="project">
+        <a class="thumb" href="https://nabvian.github.io/qbenchmed/" tabindex="-1" aria-hidden="true"><picture><source srcset="../img/qbenchmed-dark.jpg" media="(prefers-color-scheme: dark)"><img src="../img/qbenchmed-light.jpg" alt="" width="640" height="400" loading="lazy"></picture></a>
+        <div class="body">
+          <p class="kicker">Project · benchmark · quantum vs classical</p>
+          <h3>Q-BenchMed</h3>
+          <p class="pitch">Does quantum optimisation help on a real biomedical decision problem? Classical solvers and QAOA get the identical QUBO.</p>
+          <ul class="try">
+            <li>Run every solver on one QUBO, live</li>
+            <li>Re-solve the real 66-biomarker instance and see where greedy stalls</li>
+            <li>Compare the penalty-free constrained mixer with penalty QAOA</li>
+          </ul>
+          <p class="runs"><span class="pill live">Real package in your browser · Python via Pyodide</span><span class="pill">AGPL-3.0</span></p>
+          <div class="actions"><a class="button" href="https://nabvian.github.io/qbenchmed/">Open live demo</a><a class="button ghost" href="https://github.com/nabvian/qbenchmed">Source</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="open-data" class="band">
+  <div class="wrap">
+    <div class="projects-head"><h2>Open data</h2></div>
+    <div class="grid">
+      <article class="project">
+        <a class="thumb" href="https://nabvian.github.io/umna-benchmarks/" tabindex="-1" aria-hidden="true"><picture><source srcset="../img/umna-benchmarks-dark.jpg" media="(prefers-color-scheme: dark)"><img src="../img/umna-benchmarks-light.jpg" alt="" width="640" height="400" loading="lazy"></picture></a>
+        <div class="body">
+          <p class="kicker">Open data · benchmark results · continual learning</p>
+          <h3>UMNA benchmark results</h3>
+          <p class="pitch">Adding capabilities without silent regression: preregistrations, raw results and provenance. The results are open; the UMNA code is not yet released.</p>
+          <ul class="try">
+            <li>The scoreboard, including what failed</li>
+            <li>Try the promotion gate's rules yourself</li>
+            <li>Check every preregistration and result-file hash in your browser</li>
+          </ul>
+          <p class="runs"><span class="pill">Results only · code not open</span><span class="pill">CC BY 4.0</span></p>
+          <div class="actions"><a class="button" href="https://nabvian.github.io/umna-benchmarks/">Open viewer</a><a class="button ghost" href="https://github.com/nabvian/umna-benchmarks">Results repo</a></div>
         </div>
       </article>
     </div>
@@ -62,8 +177,8 @@
 
 <footer class="footer">
   <div class="wrap">
-    <p>Koushik Das · <a href="https://github.com/nabvian">github.com/nabvian</a></p>
-    <p>MIT licence unless a project states otherwise.</p>
+    <p>Koushik Das · <a href="https://github.com/nabvian/opensource">github.com/nabvian/opensource</a></p>
+    <p>Each project carries its own licence, shown on its card. None of the clinical projects is a medical device; they are research prototypes and provide no diagnosis or treatment advice.</p>
   </div>
 </footer>
 </body>
